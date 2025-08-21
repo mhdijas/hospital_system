@@ -1,0 +1,70 @@
+# Build results
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+[Aa]rtifacts/
+
+# Visual Studio cache/options
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Auto-generated files
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+*.vspscc
+*.vssscc
+
+# Test results
+TestResult*/
+*.TestResults/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+# Uncomment if you don’t want to commit NuGet package config
+# *.config
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Entity Framework
+Migrations/
+
+# Azure
+*.Publish.xml
+*.pubxml
+*.publishproj
+
+# Others
+*.dbmdl
+*.bak
+*.backup
+*.mdf
+*.ldf
+*.tmp
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# dotenv / secrets
+*.env
+secrets.json
+appsettings.Development.json
